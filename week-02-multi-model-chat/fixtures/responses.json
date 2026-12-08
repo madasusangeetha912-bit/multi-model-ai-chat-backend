@@ -1,0 +1,21 @@
+
+{
+    "valid_text": {
+        "provider": "openai",
+        "text": "Hello! Welcome to AI Chat.",
+        "success": true,
+        "error": ""
+    },
+    "empty_text": {
+        "provider": "openai",
+        "text": "",
+        "success": false,
+        "error": "Empty response received"
+    },
+    "exception": {
+        "provider": "openai",
+        "text": "",
+        "success": false,
+        "error": "API connection failed"
+    }
+}

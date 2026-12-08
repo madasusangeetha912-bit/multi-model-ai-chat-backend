@@ -1,0 +1,9 @@
+Test Case,Expected Result,Actual Result,Status
+Conversation Clear,Empty history,Empty history,Pass
+Conversation Separation,Independent messages,Independent messages,Pass
+Empty Response,Reject empty input,Rejected empty input,Pass
+Interrupted Stream,Handle interruption,RuntimeError handled,Pass
+Missing API Key,Clear local error,Clear local error,Pass
+Three Streaming Chunks,Combine three chunks,Combined successfully,Pass
+Unknown Provider,Reject unknown provider,ValueError raised,Pass
+Valid Response,Return normalized text,Mocked Hello response,Pass
